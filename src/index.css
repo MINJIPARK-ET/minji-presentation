@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'GmarketSansMedium';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'GmarketSansBold';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@theme {
+  --font-sans: "GmarketSansMedium", sans-serif;
+  --font-cute: "GmarketSansBold", sans-serif;
+}
+
+body {
+  @apply bg-white text-[#333] antialiased overflow-x-hidden;
+  font-family: "GmarketSansMedium", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "GmarketSansBold", sans-serif;
+}
+
+.aspect-16-9 {
+  aspect-ratio: 16 / 9;
+}
+
+@keyframes float-soft {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float-soft {
+  animation: float-soft 5s ease-in-out infinite;
+}
+
+.emoji {
+  position: absolute;
+  pointer-events: none;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.15));
+  background: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border: none !important;
+  z-index: 20;
+}
+
+.hero-title {
+  font-family: "GmarketSansBold", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.hero-kicker {
+  font-family: "GmarketSansBold", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
